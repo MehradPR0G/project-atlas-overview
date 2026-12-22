@@ -1,182 +1,383 @@
-<div align="center">
+<div align="center">PROJECT ATLAS
 
-# 🌐 PROJECT ATLAS
-### Next-Generation Enterprise Identity & Access Management (IAM)
+Enterprise Identity & Access Management Platform
 
-<p align="center">
-  <b>A modular, multi-tenant identity fabric engineered for sovereign context isolation, deterministic RBAC governance, and hardened token orchestration.</b>
-</p>
+A Modular Identity Infrastructure for Secure, Multi-Tenant Enterprise Environments.
 
-[![Status](https://img.shields.io/badge/System_Status-Active_Engineering-00E5FF?style=for-the-badge&logo=statuspage&logoColor=black)](#system-status)
-[![Security Hardened](https://img.shields.io/badge/Security-Argon2id_%7C_Zero_Trust-00C853?style=for-the-badge&logo=shield&logoColor=white)](#security-first-architecture)
-[![Architecture](https://img.shields.io/badge/Architecture-Modular_Monolith-6200EA?style=for-the-badge&logo=diagram-next&logoColor=white)](#system-architecture)
-[![License](https://img.shields.io/badge/IP_Status-Proprietary_%26_Confidential-D50000?style=for-the-badge&logo=lock&logoColor=white)](#intellectual-property--confidentiality)
+Building a unified foundation for identity management, authentication, authorization, and secure application integration.
 
-<br/>
+<br/>""Status" (https://img.shields.io/badge/Status-Active_Development-0D9488?style=for-the-badge)" (#project-status)
 
-[Executive Summary](#executive-summary) •
-[Core Pillars](#core-capabilities--architectural-pillars) •
-[System Architecture](#system-architecture) •
-[Enterprise Tech Stack](#enterprise-technology-stack) •
-[Security Model](#security-first-architecture) •
-[Roadmap](#engineering-roadmap) •
-[Contact](#inquiries--private-evaluations)
+""Architecture" (https://img.shields.io/badge/Architecture-Modular_Monolith-6366F1?style=for-the-badge)" (#architecture-overview)
 
----
+""Backend" (https://img.shields.io/badge/Backend-Python%20%7C%20FastAPI-3776AB?style=for-the-badge&logo=fastapi&logoColor=white)" (#technology-stack)
 
-</div>
+""Frontend" (https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)" (#technology-stack)
 
-> 🔒 **Proprietary Software Notice:**  
-> This public registry serves exclusively as the **authoritative architectural showcase, system documentation, and design specifications** for Project Atlas. The production codebase, security test suites, Alembic internal migrations, and CI/CD pipelines are preserved within a secured private infrastructure.
+""IP" (https://img.shields.io/badge/Intellectual_Property-Proprietary-B91C1C?style=for-the-badge)" (#intellectual-property)
 
----
+<br/>"Overview" (#overview) ·
+"Capabilities" (#core-capabilities) ·
+"Architecture" (#architecture-overview) ·
+"Technology" (#technology-stack) ·
+"Security" (#security-architecture) ·
+"Roadmap" (#development-roadmap) ·
+"Contact" (#contact)
 
-## 🏛️ Executive Summary
+</div>---
 
-Modern enterprise ecosystems require centralized identity orchestration without compromising multi-tenant data sovereignty or horizontal scalability. **Project Atlas** is an industrial-strength IAM platform engineered from the ground up to solve complex enterprise authentication, hierarchical tenancy, and runtime authorization.
+«Proprietary Project Notice
 
-Adopting the high-cohesion, low-coupling benefits of a **Modular Monolith**, Atlas eliminates microservice latency and operational overhead while strictly preserving domain boundaries, transactional atomicity, and tenant-scoped perimeter defenses.
+Project Atlas is an independently developed software platform. This repository serves as its public-facing project overview and architectural showcase. The primary application source code, internal implementation details, and development infrastructure are maintained separately in a private repository.»
 
 ---
 
-## ⚡ Core Capabilities & Architectural Pillars
+Overview
+
+Project Atlas is an Enterprise Identity and Access Management (IAM) platform designed to provide a centralized foundation for managing digital identities, organizational structures, access policies, and application integrations.
+
+As software ecosystems become increasingly interconnected, managing identities and permissions across multiple organizations and applications becomes a critical infrastructure challenge.
+
+Atlas addresses this challenge through a unified identity architecture built around three fundamental principles:
+
+- Identity Centralization — A consistent foundation for managing users, organizations, and application identities.
+- Access Governance — Structured, permission-based authorization with clearly defined ownership and access boundaries.
+- Tenant Isolation — Organizational separation designed to preserve data boundaries and prevent unauthorized cross-tenant access.
+
+The platform follows a Modular Monolith architecture, combining the operational simplicity of a unified application with the architectural discipline of independently structured business domains.
+
+Rather than introducing premature distributed-system complexity, Atlas prioritizes strong internal boundaries, maintainability, transactional consistency, and a foundation that can evolve alongside enterprise requirements.
+
+Core Capabilities
+
+Atlas is being developed around a collection of interconnected identity and access management domains.
 
 <table>
-  <tr>
-    <td width="50%">
-      <h3>🏢 Strict Multi-Tenancy</h3>
-      <p>Deterministic data segregation across organizational boundaries. Every query, mutation, and context switch is guarded by tenant-aware isolation filters, completely eliminating cross-tenant leakage.</p>
-    </td>
-    <td width="50%">
-      <h3>🛡️ Cryptographic Auth Engine</h3>
-      <p>Stateless short-lived <b>JWT access tokens</b> paired with secure refresh token rotation. Built-in <b>Reuse Detection</b> invalidates compromised token families in real time.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🔐 Hierarchical RBAC</h3>
-      <p>Granular, tenant-scoped permission governance. Decoupled role definitions allow enterprise operators to customize authorization policies dynamically without schema drift.</p>
-    </td>
-    <td width="50%">
-      <h3>🧩 Modular Domain Isolation</h3>
-      <p>Clear internal interfaces dividing Identity, Organization, Access Control, and Client Application registries to ensure straightforward maintainability and auditability.</p>
-    </td>
-  </tr>
-</table>
+<tr>
+<td width="50%" valign="top">Identity Management
 
----
+A centralized foundation for identity and account management.
 
-## 📐 System Architecture
+- User identity management
+- Account lifecycle operations
+- Authentication workflows
+- Account state validation
+- Identity-related access boundaries
 
-Project Atlas utilizes an asynchronous, high-throughput request lifecycle designed to validate security claims before invoking domain entities.
+</td>
+<td width="50%" valign="top">Multi-Tenant Organizations
 
-```mermaid
+Organizational structures with tenant-aware data boundaries.
+
+- Organization management
+- Tenant-scoped membership
+- Organizational context
+- Tenant-aware authorization
+- Separation of organizational data
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">Role-Based Access Control
+
+Structured authorization through roles and permissions.
+
+- Role management
+- Custom permission definitions
+- Role-permission assignments
+- Context-aware authorization
+- Least-privilege access principles
+
+</td>
+<td width="50%" valign="top">Application Registry
+
+A centralized registry for managing applications within the Atlas ecosystem.
+
+- Application registration
+- Application metadata management
+- Tenant-aware application ownership
+- Application-level permission integration
+- Structured application administration
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">Authentication Infrastructure
+
+A secure foundation for account authentication and session lifecycle management.
+
+- Credential-based authentication
+- JWT access tokens
+- Refresh token rotation
+- Refresh token reuse detection
+- Browser-oriented authentication flows
+
+</td>
+<td width="50%" valign="top">Administrative Interface
+
+A web-based management experience for interacting with Atlas capabilities.
+
+- Organization administration
+- Member management
+- Role and permission management
+- Application registry interface
+- Centralized management workflows
+
+</td>
+</tr>
+</table>---
+
+Architecture Overview
+
+Project Atlas follows a Modular Monolith architecture with clearly separated application domains and controlled interactions between them.
+
+The architecture is designed to maintain a coherent application boundary while avoiding unnecessary coupling between identity, organizational management, authorization, and application registration.
+
+High-Level Architecture
+
 flowchart TB
-    classDef client fill:#1E293B,stroke:#00E5FF,stroke-width:2px,color:#fff;
-    classDef boundary fill:#0F172A,stroke:#64748B,stroke-width:2px,stroke-dasharray: 5 5,color:#fff;
-    classDef core fill:#1E1B4B,stroke:#818CF8,stroke-width:2px,color:#fff;
-    classDef storage fill:#064E3B,stroke:#34D399,stroke-width:2px,color:#fff;
+    Client["Client Applications"]
+    Admin["Administrative Dashboard"]
 
-    Client["🌐 Client Applications / Management Console"]:::client
-
-    subgraph Atlas_Perimeter ["🔒 Atlas Secure Perimeter"]
-        Gateway["⚡ FastAPI Reverse Gateway & Context Injector"]:::core
-        TenantMW["🏢 Multi-Tenant Isolation Filter"]:::core
-        AuthEngine["🔑 Authentication Engine (Argon2id / JWT)"]:::core
-        RBACEvaluator["🛡️ RBAC Policy Decision Point (PDP)"]:::core
-        Registry["📦 Client Application Registry"]:::core
+    subgraph Presentation["Presentation Layer"]
+        API["FastAPI Application"]
+        Web["React Frontend"]
     end
 
-    subgraph Persistence ["💾 Sovereign Data Layer"]
-        DB[("🐘 PostgreSQL Engine\n(Tenant-Bounded Relational Schema)")]:::storage
+    subgraph Core["Atlas Core Domains"]
+        Identity["Identity Management"]
+        Auth["Authentication & Sessions"]
+        Organization["Organization Management"]
+        Access["RBAC & Authorization"]
+        Registry["Application Registry"]
     end
 
-    Client -->|HTTPS / Bearer JWT| Gateway
-    Gateway --> TenantMW
-    TenantMW --> AuthEngine
-    AuthEngine --> RBACEvaluator
-    RBACEvaluator --> Registry
-    TenantMW -.->|Injects Tenant Context| DB
-    Registry -->|Enforces Tenant Scoping| DB
-```
+    subgraph Infrastructure["Infrastructure Layer"]
+        Persistence["Data Access Layer"]
+        Database[("Relational Database")]
+        Security["Security & Token Utilities"]
+    end
 
-### Architectural Safeguards
-1. **Context-Driven Session Injection:** The tenant context is resolved at the middleware layer and carried through execution via contextual threads, preventing manual identifier omissions.
-2. **Defensive Token Invalidation:** If a refresh token is reused, Atlas assumes token theft, revoking all tokens descending from the parent session immediately.
-3. **HTTP-Only Secret Containment:** Web sessions leverage strictly configured `SameSite=Lax`, `Secure`, and `HttpOnly` transport cookies to neutralize XSS session hijacking.
+    Client --> API
+    Admin --> Web
+    Web --> API
 
----
+    API --> Identity
+    API --> Auth
+    API --> Organization
+    API --> Access
+    API --> Registry
 
-## 🛠️ Enterprise Technology Stack
+    Identity --> Persistence
+    Organization --> Persistence
+    Access --> Persistence
+    Registry --> Persistence
+    Auth --> Security
+    Auth --> Persistence
 
-```
-Engine:          Python 3.12+ (Asynchronous Execution via AsyncIO)
-Framework:       FastAPI (High-Performance ASGI REST Endpoints)
-Persistence:     PostgreSQL (ACID-Compliant Relational Data Layer)
-ORM & Modeling:  SQLAlchemy 2.0 (Declarative Mapping) & Pydantic v2
-Migrations:      Alembic (Deterministic Version-Controlled Evolution)
-Cryptography:    Argon2id (Memory-Hard Password Hashing) & PyJWT
-Frontend:        React 18+, TypeScript, Vite, Tailwind CSS
-Test Automation: Pytest Suite, Static Type Checking & Security Linting
-```
+    Persistence --> Database
 
----
+Architectural Principles
 
-## 🔒 Security-First Architecture
+1. Domain Separation
 
-Atlas considers security as an active operational invariant, aligning with **OWASP IAM Top 10** guidelines:
+Each major business capability is organized into a dedicated domain with explicit responsibilities and controlled dependencies.
 
-* **Password Security:** Salted and peppered hashing using **Argon2id** (configured with memory-hard parameters resisting FPGA/ASIC acceleration).
-* **Deterministic Isolation:** Database queries enforce tenant keys directly within repository abstractions; no tenant can resolve or join across neighbor boundaries.
-* **Granular Principle of Least Privilege:** Users and service applications possess zero default permissions until explicitly mapped to scoped policies.
-* **Strict Transport Hardening:** Designed exclusively for modern TLS 1.3 endpoints with zero unauthenticated parameter inspection.
+2. Tenant-Aware Execution
 
----
+Organizational context is incorporated into access-control and data-access workflows to enforce tenant boundaries.
 
-## 🗺️ Engineering Roadmap
+3. Centralized Authorization
 
-| Phase | Milestone / Capability | Status |
-| :---: | :--- | :---: |
-| **01** | Multi-Tenant Architecture & Database Isolation Schema | ✅ Complete |
-| **01** | Argon2id Authentication Engine & Secure Token Rotation | ✅ Complete |
-| **01** | Core RBAC (Tenancy Roles, Custom Permissions & Context Gates) | ✅ Complete |
-| **02** | Administrative Management Dashboard (React + TypeScript) | 🔄 In Progress |
-| **02** | Time-Based One-Time Password (TOTP) Multi-Factor Auth (MFA) | 🔄 In Progress |
-| **03** | OAuth 2.0 & OpenID Connect (OIDC) Identity Provider Module | 📋 Planned |
-| **03** | Enterprise Single Sign-On (SAML 2.0 SP Integration) | 📋 Planned |
-| **04** | SCIM 2.0 Automated User/Group Provisioning Protocol | 📋 Planned |
-| **04** | Centralized Tamper-Resistant Security Audit Trails | 📋 Planned |
+Authorization decisions are handled through structured roles, permissions, and contextual access rules rather than scattered application-level checks.
+
+4. Transactional Consistency
+
+Related operations are designed to preserve database consistency through controlled transaction boundaries.
+
+5. Evolutionary Architecture
+
+The modular structure provides room for future integrations and potential service extraction without requiring an immediate transition to microservices.
 
 ---
 
-## 🎯 Commercial & Deployment Vision
+Technology Stack
 
-Project Atlas is engineered with dual-delivery architecture in mind:
+Atlas uses a modern Python-based backend and a React-based frontend.
 
-- **SaaS Dedicated Multi-Tenant Cloud:** Fully managed enterprise identity fabric offering elastic scaling, automated tenancy lifecycle, and global availability.
-- **Self-Hosted Sovereign Installations:** Air-gapped and private-cloud deployable instances for regulated industries (FinTech, HealthTech, Enterprise Infrastructure) requiring total operational control.
+Layer| Technology
+Backend Language| Python
+Backend Framework| FastAPI
+Data Validation| Pydantic v2
+Frontend| React
+Database| Relational Database
+Database Migrations| Alembic
+ORM| SQLAlchemy
+Authentication| JWT
+API Architecture| REST
+Backend Testing| Pytest
+Frontend Tooling| Vite
+
+The technology selection prioritizes maintainability, explicit data contracts, structured application development, and long-term extensibility.
 
 ---
 
-## ⚖️ Intellectual Property & Confidentiality
+Security Architecture
 
-**Copyright © 2024–Present Mehrad. All rights reserved.**
+Security is a foundational design consideration throughout Project Atlas.
 
-> The software architecture, proprietary design patterns, source code implementations, database structures, and internal protocols of **Project Atlas** represent confidential proprietary intellectual property.
-> 
-> Unauthorized reproduction, decompilation, distribution, reverse engineering, or commercial derivation without explicit written authorization from the author is strictly prohibited.
+The platform is being developed around established application-security principles, with particular attention to identity boundaries, authentication integrity, authorization enforcement, and session lifecycle management.
+
+Authentication Security
+
+Atlas uses a token-based authentication architecture.
+
+Key mechanisms include:
+
+- Short-lived JWT access tokens.
+- Cryptographically generated refresh tokens.
+- SHA-256 hashing of stored refresh tokens.
+- Refresh token rotation.
+- Token-family tracking.
+- Refresh token reuse detection.
+- Refresh-family revocation following detected token reuse.
+
+Session Security
+
+Browser authentication flows use HTTP-only cookies to reduce direct exposure of authentication secrets to client-side JavaScript.
+
+Session lifecycle management is being expanded to support more comprehensive session visibility, revocation, and security controls.
+
+Authorization Security
+
+The authorization model follows the principle of least privilege.
+
+- Explicit role and permission assignments.
+- Tenant-scoped authorization.
+- Controlled organizational access.
+- Centralized permission evaluation.
+- Separation between authentication and authorization responsibilities.
+
+Tenant Isolation
+
+Multi-tenancy is treated as an architectural boundary rather than a simple organizational attribute.
+
+Data-access and authorization workflows are designed to respect tenant ownership and organizational context, reducing the risk of unauthorized cross-tenant access.
 
 ---
 
-## 📬 Inquiries & Private Evaluations
+Development Roadmap
 
-For confidential technical discussions, architecture evaluations, or private demonstration scheduling:
+Project Atlas is being developed incrementally, with each phase strengthening the platform's identity infrastructure before introducing more advanced enterprise capabilities.
 
-- **Architect & Lead Developer:** **Mehrad** ([@MehradPR0G](https://github.com/MehradPR0G))
-- **Domain Specialization:** Backend Systems Architecture, IAM Security, Scalable Distributed Foundations
-- **GitHub Inquiries:** Create an issue on this showcase repository or reach out directly via developer profile contacts.
+Phase| Milestone| Status
+01| Core Identity & Account Infrastructure| Complete
+01| Multi-Tenant Organization Foundation| Complete
+01| Role-Based Access Control| Complete
+01| Application Registry| Complete
+01| Project Architecture & Development Documentation| Complete
+02| Security & Identity Core Hardening| In Progress
+02| Advanced Session Management| Planned
+02| Authentication Lifecycle Improvements| Planned
+02| Centralized Session Revocation & Management| Planned
+03| Multi-Factor Authentication (MFA)| Planned
+03| OAuth 2.0 & OpenID Connect (OIDC)| Planned
+03| Enterprise Single Sign-On (SSO)| Planned
+04| SAML 2.0 Integration| Planned
+04| SCIM 2.0 Provisioning| Planned
+04| Advanced Security Audit Infrastructure| Planned
 
-<div align="center">
-  <sub>Built with engineering rigor and relentless focus on identity security.</sub>
+Roadmap items represent development direction and do not imply that planned capabilities are currently available.
+
+---
+
+Product Vision
+
+The long-term objective of Project Atlas is to establish a flexible identity infrastructure capable of supporting different enterprise deployment models and operational environments.
+
+SaaS Deployment
+
+A centrally managed identity platform designed for multiple organizations.
+
+Potential capabilities include:
+
+- Managed organizational environments.
+- Centralized identity infrastructure.
+- Tenant lifecycle management.
+- Scalable application integrations.
+- Managed platform operations.
+
+Self-Hosted Deployment
+
+An independently deployable identity infrastructure for organizations requiring greater control over their systems and operational environments.
+
+Potential capabilities include:
+
+- Private infrastructure deployment.
+- Organization-controlled data boundaries.
+- Private-cloud compatibility.
+- Restricted-network deployment scenarios.
+- Enterprise-controlled infrastructure operations.
+
+Both deployment models are part of the long-term product direction.
+
+---
+
+Engineering Philosophy
+
+Project Atlas is guided by a set of engineering principles that influence architectural and implementation decisions.
+
+Principle| Engineering Direction
+Security First| Security boundaries are part of the core architecture.
+Separation of Concerns| Business domains maintain explicit responsibilities.
+Least Privilege| Access is explicitly governed through permissions.
+Tenant Isolation| Organizational boundaries are enforced throughout the system.
+Maintainability| Prefer understandable and sustainable implementations.
+Scalability| Build a foundation that supports future growth.
+Simplicity| Avoid unnecessary infrastructure and architectural complexity.
+Extensibility| Support future identity protocols and integrations.
+
+---
+
+Intellectual Property
+
+Copyright © 2026 Mehrad. All Rights Reserved.
+
+Project Atlas is a proprietary software project.
+
+The architectural designs, implementation strategies, internal source code, database structures, application logic, and associated technical materials constitute the intellectual property of the project author.
+
+Unless explicitly authorized in writing, no permission is granted to reproduce, redistribute, commercially exploit, or create derivative implementations from proprietary project materials.
+
+This repository is intended for project presentation and architectural reference. It does not constitute a license to use or distribute the private application codebase.
+
+---
+
+Contact
+
+Project: Project Atlas
+
+Architect & Lead Developer: Mehrad
+
+GitHub: "@MehradPR0G" (https://github.com/MehradPR0G)
+
+Specialization:
+
+- Identity & Access Management
+- Backend Systems Architecture
+- Authentication & Authorization
+- Multi-Tenant Software Systems
+- Application Security
+- Enterprise Software Engineering
+
+For technical discussions, architectural inquiries, or potential collaboration, please use the GitHub profile contact channels.
+
+---
+
+<div align="center">PROJECT ATLAS
+
+Building the foundation for secure digital identity.
+
+<br/><sub>Designed and engineered with a focus on security, architectural integrity, and long-term sustainability.</sub>
+
 </div>
-```
