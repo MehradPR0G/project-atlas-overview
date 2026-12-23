@@ -571,6 +571,6 @@ For technical discussions, architectural inquiries, or potential collaboration, 
 
 <br/><br/>
 
-**© 2026 Mehrad · Project Atlas · All Rights Reserved**
+**© 2026 Mehrad Khodnia· Project Atlas · All Rights Reserved**
 
 </div>
