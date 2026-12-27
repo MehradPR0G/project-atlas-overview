@@ -1,4 +1,5 @@
-::: {align="center"}
+<div align="center">
+
 # PROJECT ATLAS
 
 ### ENTERPRISE IDENTITY & ACCESS MANAGEMENT PLATFORM
@@ -9,15 +10,15 @@ Environments.**
 Building a unified foundation for digital identity, authentication,
 authorization, and secure application integration.
 
-`<br/>`{=html}
+<br/>
 
-`<img src="https://img.shields.io/badge/PROJECT-ACTIVE_DEVELOPMENT-0D9488?style=for-the-badge" alt="Active Development"/>`{=html}
-`<img src="https://img.shields.io/badge/ARCHITECTURE-MODULAR_MONOLITH-6366F1?style=for-the-badge" alt="Modular Monolith"/>`{=html}
-`<img src="https://img.shields.io/badge/BACKEND-PYTHON%20%7C%20FASTAPI-3776AB?style=for-the-badge&logo=fastapi&logoColor=white" alt="Python FastAPI"/>`{=html}
-`<img src="https://img.shields.io/badge/FRONTEND-REACT%20%7C%20TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="React TypeScript"/>`{=html}
-`<img src="https://img.shields.io/badge/INTELLECTUAL_PROPERTY-PROPRIETARY-B91C1C?style=for-the-badge" alt="Proprietary"/>`{=html}
+<img src="https://img.shields.io/badge/PROJECT-ACTIVE_DEVELOPMENT-0D9488?style=for-the-badge" alt="Active Development"/>
+<img src="https://img.shields.io/badge/ARCHITECTURE-MODULAR_MONOLITH-6366F1?style=for-the-badge" alt="Modular Monolith"/>
+<img src="https://img.shields.io/badge/BACKEND-PYTHON%20%7C%20FASTAPI-3776AB?style=for-the-badge&logo=fastapi&logoColor=white" alt="Python FastAPI"/>
+<img src="https://img.shields.io/badge/FRONTEND-REACT%20%7C%20TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="React TypeScript"/>
+<img src="https://img.shields.io/badge/INTELLECTUAL_PROPERTY-PROPRIETARY-B91C1C?style=for-the-badge" alt="Proprietary"/>
 
-`<br/>`{=html}
+<br/>
 
 [Overview](#01--project-overview) ·
 [Capabilities](#03--core-capabilities) ·
@@ -26,17 +27,20 @@ authorization, and secure application integration.
 [Roadmap](#07--development-roadmap) · [Vision](#08--product-vision) ·
 [Contact](#12--contact--project-ownership)
 
-`<br/>`{=html}
+<br/>
 
 **Identity. Access. Trust.**
-:::
+
+</div>
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+<div align="center">
+
 > A centralized identity foundation for organizations, applications, and
 > digital ecosystems.
-:::
+
+</div>
 
 ## 01 · Project Overview
 
@@ -53,51 +57,35 @@ collection of application-specific login systems.
 Project Atlas is being engineered to address this problem through a
 modular identity infrastructure built around three fundamental pillars:
 
-```{=html}
 <table>
-```
-```{=html}
 <tr>
-```
-```{=html}
 <td width="33%" align="center">
-```
+
 ### Identity
 
 Centralized management of digital identities, accounts, and
 organizational membership.
 
-```{=html}
 </td>
-```
-```{=html}
 <td width="33%" align="center">
-```
+
 ### Authorization
 
 Structured access governance through roles, permissions, and contextual
 policies.
 
-```{=html}
 </td>
-```
-```{=html}
 <td width="33%" align="center">
-```
+
 ### Isolation
 
 Tenant-aware architecture designed to preserve organizational and
 customer data boundaries.
 
-```{=html}
 </td>
-```
-```{=html}
 </tr>
-```
-```{=html}
 </table>
-```
+
 The long-term product direction includes both SaaS and self-hosted
 enterprise deployment models. The current development priority is to
 stabilize the IAM core before expanding into advanced identity protocols
@@ -107,40 +95,23 @@ and broader enterprise capabilities.
 
 ## 02 · Project Status
 
-::: {align="center"}
-  -----------------------------------------------------------------------
-  Development Area                            Current Status
-  ------------------------------- ---------------------------------------
-  Project Baseline & Development                 Complete
-  Foundation                      
+<div align="center">
 
-  Identity & Account Foundation      Implemented; under stabilization
+| Development Area                          |                Current Status                |
+|:------------------------------------------|:--------------------------------------------:|
+| Project Baseline & Development Foundation |                   Complete                   |
+| Identity & Account Foundation             |       Implemented; under stabilization       |
+| Organization & Membership Foundation      |     Implemented; boundary review ongoing     |
+| Role-Based Access Control                 |  Implemented; authorization review ongoing   |
+| Application Registry                      |     Implemented; security review planned     |
+| Session Contract & Frontend Alignment     | Implemented; behavioral verification pending |
+| Audit Event Semantics & Coverage          |               Analysis queued                |
+| IAM Core Stabilization                    |                 In Progress                  |
+| OAuth 2.0 / OpenID Connect                |                   Planned                    |
+| Enterprise Federation & Provisioning      |                   Planned                    |
+| SaaS & Self-Hosted Productization         |                   Planned                    |
 
-  Organization & Membership        Implemented; boundary review ongoing
-  Foundation                      
-
-  Role-Based Access Control          Implemented; authorization review
-                                                  ongoing
-
-  Application Registry             Implemented; security review planned
-
-  Session Contract & Frontend      Implemented; behavioral verification
-  Alignment                                       pending
-
-  Audit Event Semantics &                     Analysis queued
-  Coverage                        
-
-  IAM Core Stabilization                        In Progress
-
-  OAuth 2.0 / OpenID Connect                      Planned
-
-  Enterprise Federation &                         Planned
-  Provisioning                    
-
-  SaaS & Self-Hosted                              Planned
-  Productization                  
-  -----------------------------------------------------------------------
-:::
+</div>
 
 Project Atlas is in active development and has **not yet reached a
 stable production release**.
@@ -148,35 +119,35 @@ stable production release**.
 ### Current Development Checkpoint
 
 The project has completed its initial baseline phase and is now working
-through **Phase 01 --- IAM Core Stabilization**.
+through **Phase 01 — IAM Core Stabilization**.
 
 The current checkpoint includes:
 
--   **Phase 00 --- Project Baseline:** formally closed.
--   **Task 1.1A --- Session Architecture & Contract Analysis:** analysis
-    completed and reviewed.
--   **Task 1.1B --- Session Contract & Frontend Alignment:**
-    implementation reported complete.
--   **Session contract:** frontend session identifiers now follow the
-    backend UUID contract; unsupported session metadata fields have been
-    removed from the frontend contract and UI.
--   **Authentication errors:** machine-readable authentication error
-    codes have been introduced to distinguish access-token expiration,
-    revoked sessions, and invalid tokens.
--   **Frontend HTTP client:** a shared client with single-flight refresh
-    coordination and bounded request retry has been implemented.
--   **Refresh architecture decision:** the frontend refresh path is
-    approved to use the Browser Cookie Flow with an HTTP-only refresh
-    cookie.
--   **Reported verification:** the backend test suite completed with 148
-    passed and 1 warning; the frontend TypeScript check and production
-    build were reported successful.
--   **Remaining verification:** end-to-end behavior of browser
-    login/refresh, concurrent refresh handling, retry limits, cookie
-    security controls, and failure paths still requires focused evidence
-    before the session work can be considered fully verified.
--   **Next selected analysis task:** Task 1.2A --- Audit Semantics &
-    Event Catalog Design.
+- **Phase 00 — Project Baseline:** formally closed.
+- **Task 1.1A — Session Architecture & Contract Analysis:** analysis
+  completed and reviewed.
+- **Task 1.1B — Session Contract & Frontend Alignment:** implementation
+  reported complete.
+- **Session contract:** frontend session identifiers now follow the
+  backend UUID contract; unsupported session metadata fields have been
+  removed from the frontend contract and UI.
+- **Authentication errors:** machine-readable authentication error codes
+  have been introduced to distinguish access-token expiration, revoked
+  sessions, and invalid tokens.
+- **Frontend HTTP client:** a shared client with single-flight refresh
+  coordination and bounded request retry has been implemented.
+- **Refresh architecture decision:** the frontend refresh path is
+  approved to use the Browser Cookie Flow with an HTTP-only refresh
+  cookie.
+- **Reported verification:** the backend test suite completed with 148
+  passed and 1 warning; the frontend TypeScript check and production
+  build were reported successful.
+- **Remaining verification:** end-to-end behavior of browser
+  login/refresh, concurrent refresh handling, retry limits, cookie
+  security controls, and failure paths still requires focused evidence
+  before the session work can be considered fully verified.
+- **Next selected analysis task:** Task 1.2A — Audit Semantics & Event
+  Catalog Design.
 
 Reported test and build results describe the execution reported for this
 checkpoint; they should not be interpreted as an independent security
@@ -195,65 +166,65 @@ workflow is production-ready.
 
 A centralized foundation for managing digital identities and accounts.
 
--   User registration and account management
--   Account state validation
--   Current-user identity workflows
--   Identity-related access boundaries
--   Organizational membership integration
+- User registration and account management
+- Account state validation
+- Current-user identity workflows
+- Identity-related access boundaries
+- Organizational membership integration
 
 ### 02. Multi-Tenant Organization Management
 
 A tenant-aware organizational model intended to support multiple
 independent organizations within a shared platform.
 
--   Organization management
--   Tenant-scoped memberships
--   Organizational context
--   Tenant-aware access validation
--   Separation of organizational data
--   Explicit distinction between Atlas platform tenants/customers and
-    organizations or memberships inside a customer environment
+- Organization management
+- Tenant-scoped memberships
+- Organizational context
+- Tenant-aware access validation
+- Separation of organizational data
+- Explicit distinction between Atlas platform tenants/customers and
+  organizations or memberships inside a customer environment
 
 ### 03. Role-Based Access Control
 
 A structured authorization model based on explicitly assigned roles and
 permissions.
 
--   Role management
--   Permission definitions
--   Role-permission assignments
--   Tenant-scoped authorization foundations
--   Least-privilege access principles
--   Ongoing review of global/platform versus tenant-scoped authorization
-    semantics
+- Role management
+- Permission definitions
+- Role-permission assignments
+- Tenant-scoped authorization foundations
+- Least-privilege access principles
+- Ongoing review of global/platform versus tenant-scoped authorization
+  semantics
 
 ### 04. Application Registry
 
 A centralized registry for managing applications within the Atlas
 ecosystem.
 
--   Application registration
--   Application metadata management
--   Tenant-aware application ownership
--   Client credential foundations
--   Application-level permission integration
--   Planned review of credential lifecycle, rotation, scopes, and client
-    authentication
+- Application registration
+- Application metadata management
+- Tenant-aware application ownership
+- Client credential foundations
+- Application-level permission integration
+- Planned review of credential lifecycle, rotation, scopes, and client
+  authentication
 
 ### 05. Authentication & Session Infrastructure
 
 An authentication foundation designed to manage account verification,
 token lifecycle operations, and session state.
 
--   Credential-based authentication
--   JWT access tokens
--   Refresh-token lifecycle and rotation foundations
--   Refresh-token hashing and token-family tracking
--   Refresh-token reuse-detection foundations
--   Session listing and revocation workflows
--   Stateful access-token validation through the associated session
--   Browser-oriented authentication using HTTP-only cookies
--   Shared frontend request handling and controlled refresh retry
+- Credential-based authentication
+- JWT access tokens
+- Refresh-token lifecycle and rotation foundations
+- Refresh-token hashing and token-family tracking
+- Refresh-token reuse-detection foundations
+- Session listing and revocation workflows
+- Stateful access-token validation through the associated session
+- Browser-oriented authentication using HTTP-only cookies
+- Shared frontend request handling and controlled refresh retry
 
 Authentication and session behavior is still undergoing focused review
 and hardening. The exact guarantees of rotation, reuse detection,
@@ -264,23 +235,23 @@ implementation review and targeted tests.
 
 A web-based interface for managing core platform capabilities.
 
--   Organization administration
--   Member management
--   Role and permission management
--   Application registry interface
--   Session visibility and management
--   Centralized management workflows
+- Organization administration
+- Member management
+- Role and permission management
+- Application registry interface
+- Session visibility and management
+- Centralized management workflows
 
-### 07. Audit & Security Observability --- In Development
+### 07. Audit & Security Observability — In Development
 
 An audit foundation intended to make security-relevant activity
 traceable and reviewable.
 
--   Audit event catalog and naming conventions
--   Coverage of security-sensitive operations
--   Payload safety and sensitive-data exclusion
--   Transactional behavior and consistency
--   Review of failure and success semantics
+- Audit event catalog and naming conventions
+- Coverage of security-sensitive operations
+- Payload safety and sensitive-data exclusion
+- Transactional behavior and consistency
+- Review of failure and success semantics
 
 The audit event catalog and coverage are the next selected analysis
 area; this capability should not be considered complete.
@@ -301,7 +272,7 @@ complexity.
 
 ### High-Level Architecture
 
-``` mermaid
+```mermaid
 flowchart TB
     subgraph Consumers["APPLICATION ECOSYSTEM"]
         Client["Client Applications"]
@@ -355,42 +326,25 @@ flowchart TB
 
 ### Architectural Principles
 
-  -----------------------------------------------------------------------
-  Principle                           Engineering Direction
-  ----------------------------------- -----------------------------------
-  Domain Separation                   Independent business
-                                      responsibilities
-
-  Tenant Isolation                    Explicit organizational and
-                                      customer access boundaries
-
-  Centralized Authorization           Consistent permission evaluation
-
-  Transactional Consistency           Controlled database operations and
-                                      audit semantics
-
-  Maintainability                     Clear and sustainable internal
-                                      structure
-
-  Extensibility                       Support for future protocols and
-                                      integrations
-
-  Simplicity                          Avoid unnecessary architectural
-                                      complexity
-
-  Verifiability                       Important security behavior must be
-                                      supported by tests and evidence
-  -----------------------------------------------------------------------
+| Principle                 | Engineering Direction                                               |
+|:--------------------------|:--------------------------------------------------------------------|
+| Domain Separation         | Independent business responsibilities                               |
+| Tenant Isolation          | Explicit organizational and customer access boundaries              |
+| Centralized Authorization | Consistent permission evaluation                                    |
+| Transactional Consistency | Controlled database operations and audit semantics                  |
+| Maintainability           | Clear and sustainable internal structure                            |
+| Extensibility             | Support for future protocols and integrations                       |
+| Simplicity                | Avoid unnecessary architectural complexity                          |
+| Verifiability             | Important security behavior must be supported by tests and evidence |
 
 ### Important Domain Boundary
 
 Atlas distinguishes between two different concepts:
 
--   **Platform Tenant / Customer:** an entity that consumes or is
-    managed by the Atlas platform.
--   **Organization / Membership:** an organizational identity and
-    membership context represented within the customer-facing IAM
-    domain.
+- **Platform Tenant / Customer:** an entity that consumes or is managed
+  by the Atlas platform.
+- **Organization / Membership:** an organizational identity and
+  membership context represented within the customer-facing IAM domain.
 
 These concepts must not be treated as interchangeable. Their
 relationship, ownership, and authorization boundaries are subject to
@@ -412,375 +366,78 @@ operational or scaling requirements justify it.
 
 Project Atlas uses a Python-based backend and a React-based frontend.
 
-```{=html}
 <table>
-```
-```{=html}
 <thead>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<th align="left">
-```
-Layer
-```{=html}
-</th>
-```
-```{=html}
-<th align="left">
-```
-Technology
-```{=html}
-</th>
-```
-```{=html}
-<th align="left">
-```
-Purpose
-```{=html}
-</th>
-```
-```{=html}
+<th align="left">Layer</th>
+<th align="left">Technology</th>
+<th align="left">Purpose</th>
 </tr>
-```
-```{=html}
 </thead>
-```
-```{=html}
 <tbody>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td>
-```
-Backend
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Python
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Application development
-```{=html}
-</td>
-```
-```{=html}
+<td>Backend</td>
+<td>Python</td>
+<td>Application development</td>
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td>
-```
-Backend Framework
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-FastAPI
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-REST API and application services
-```{=html}
-</td>
-```
-```{=html}
+<td>Backend Framework</td>
+<td>FastAPI</td>
+<td>REST API and application services</td>
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td>
-```
-Frontend
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-React
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Administrative interface
-```{=html}
-</td>
-```
-```{=html}
+<td>Frontend</td>
+<td>React</td>
+<td>Administrative interface</td>
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td>
-```
-Frontend Language
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-TypeScript
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Type-safe frontend development
-```{=html}
-</td>
-```
-```{=html}
+<td>Frontend Language</td>
+<td>TypeScript</td>
+<td>Type-safe frontend development</td>
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td>
-```
-Frontend Tooling
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Vite
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Development and build tooling
-```{=html}
-</td>
-```
-```{=html}
+<td>Frontend Tooling</td>
+<td>Vite</td>
+<td>Development and build tooling</td>
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td>
-```
-UI Styling
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Tailwind CSS
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Interface styling
-```{=html}
-</td>
-```
-```{=html}
+<td>UI Styling</td>
+<td>Tailwind CSS</td>
+<td>Interface styling</td>
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td>
-```
-Database
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-PostgreSQL
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Relational data persistence
-```{=html}
-</td>
-```
-```{=html}
+<td>Database</td>
+<td>PostgreSQL</td>
+<td>Relational data persistence</td>
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td>
-```
-ORM
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-SQLAlchemy 2
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Database interaction
-```{=html}
-</td>
-```
-```{=html}
+<td>ORM</td>
+<td>SQLAlchemy 2</td>
+<td>Database interaction</td>
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td>
-```
-Migrations
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Alembic
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Database schema management
-```{=html}
-</td>
-```
-```{=html}
+<td>Migrations</td>
+<td>Alembic</td>
+<td>Database schema management</td>
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td>
-```
-Validation
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Pydantic v2
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Data validation and schemas
-```{=html}
-</td>
-```
-```{=html}
+<td>Validation</td>
+<td>Pydantic v2</td>
+<td>Data validation and schemas</td>
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td>
-```
-Authentication
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-JWT / Argon2
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Token-based authentication and password hashing
-```{=html}
-</td>
-```
-```{=html}
+<td>Authentication</td>
+<td>JWT / Argon2</td>
+<td>Token-based authentication and password hashing</td>
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td>
-```
-Testing
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Pytest
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-Backend testing
-```{=html}
-</td>
-```
-```{=html}
+<td>Testing</td>
+<td>Pytest</td>
+<td>Backend testing</td>
 </tr>
-```
-```{=html}
 </tbody>
-```
-```{=html}
 </table>
-```
+
 The technology selection emphasizes explicit data contracts,
 maintainable application structure, reliable persistence, and long-term
 extensibility.
@@ -802,15 +459,15 @@ data.
 The current implementation includes authentication and token-lifecycle
 foundations such as:
 
--   Password hashing using Argon2
--   JWT-based access tokens
--   Refresh-token lifecycle and rotation mechanisms
--   Hashed refresh-token persistence
--   Token-family tracking
--   Refresh-token reuse-detection mechanisms
--   Session-aware access-token validation
--   Session revocation workflows
--   Machine-readable authentication error responses
+- Password hashing using Argon2
+- JWT-based access tokens
+- Refresh-token lifecycle and rotation mechanisms
+- Hashed refresh-token persistence
+- Token-family tracking
+- Refresh-token reuse-detection mechanisms
+- Session-aware access-token validation
+- Session revocation workflows
+- Machine-readable authentication error responses
 
 The exact behavior and security guarantees of these mechanisms remain
 subject to focused review and verification.
@@ -822,14 +479,14 @@ with an HTTP-only refresh cookie.
 
 The intended client behavior includes:
 
--   Keeping the refresh secret inaccessible to ordinary client-side
-    JavaScript
--   Using the browser refresh endpoint for refresh operations
--   Coordinating simultaneous refresh attempts through a shared promise
--   Retrying an original request no more than once after a refreshable
-    access-token expiration
--   Avoiding refresh attempts for revoked sessions or invalid tokens
--   Handling refresh failure as an authentication-expiration event
+- Keeping the refresh secret inaccessible to ordinary client-side
+  JavaScript
+- Using the browser refresh endpoint for refresh operations
+- Coordinating simultaneous refresh attempts through a shared promise
+- Retrying an original request no more than once after a refreshable
+  access-token expiration
+- Avoiding refresh attempts for revoked sessions or invalid tokens
+- Handling refresh failure as an authentication-expiration event
 
 Cookie configuration, Origin/CSRF protections, login-to-refresh
 consistency, and end-to-end browser behavior must be verified as part of
@@ -841,13 +498,13 @@ browser threats.
 
 The authorization model follows the principle of least privilege.
 
--   Explicit role and permission assignments
--   Tenant-scoped access validation foundations
--   Centralized permission evaluation
--   Organizational access boundaries
--   Separation of authentication and authorization responsibilities
--   Ongoing resolution of global/platform versus tenant-scoped
-    authorization semantics
+- Explicit role and permission assignments
+- Tenant-scoped access validation foundations
+- Centralized permission evaluation
+- Organizational access boundaries
+- Separation of authentication and authorization responsibilities
+- Ongoing resolution of global/platform versus tenant-scoped
+  authorization semantics
 
 ### Tenant Isolation
 
@@ -865,22 +522,15 @@ source of secrets or sensitive credentials.
 
 The audit design work will define:
 
--   Which events must be recorded
--   Which fields are permitted in event payloads
--   Which credentials and sensitive values must never be recorded
--   How audit persistence relates to the transaction being audited
--   How successful and failed operations are represented
+- Which events must be recorded
+- Which fields are permitted in event payloads
+- Which credentials and sensitive values must never be recorded
+- How audit persistence relates to the transaction being audited
+- How successful and failed operations are represented
 
-```{=html}
 <blockquote>
-```
-Security mechanisms are part of the current implementation, but the
-platform is still undergoing security hardening. No independent security
-certification, formal compliance attestation, or penetration-testing
-claim is made.
-```{=html}
+Security mechanisms are part of the current implementation, but the platform is still undergoing security hardening. No independent security certification, formal compliance attestation, or penetration-testing claim is made.
 </blockquote>
-```
 
 ------------------------------------------------------------------------
 
@@ -892,7 +542,7 @@ capabilities.
 
 ### Master Development Phases
 
-``` mermaid
+```mermaid
 flowchart TD
     P00["PHASE 00<br/>Project Baseline"]
     P01["PHASE 01<br/>IAM Core Stabilization"]
@@ -924,21 +574,21 @@ flowchart TD
 
 ### Phase Status
 
-   Phase  Milestone                               Status
-  ------- ------------------------------------ -------------
-    00    Project Baseline                       Complete
-    01    IAM Core Stabilization                In Progress
-    02    Identity Protocols                      Planned
-    03    B2B Organization Identity               Planned
-    04    Advanced Authentication & Security      Planned
-    05    Enterprise SSO & Federation             Planned
-    06    Developer Experience & Integration      Planned
-    07    SaaS Platform                           Planned
-    08    Self-Hosted Enterprise                  Planned
-    09    Advanced Enterprise IAM                 Planned
-    10    Commercial Maturity & Scale             Planned
+| Phase | Milestone                          |   Status    |
+|:-----:|:-----------------------------------|:-----------:|
+|  00   | Project Baseline                   |  Complete   |
+|  01   | IAM Core Stabilization             | In Progress |
+|  02   | Identity Protocols                 |   Planned   |
+|  03   | B2B Organization Identity          |   Planned   |
+|  04   | Advanced Authentication & Security |   Planned   |
+|  05   | Enterprise SSO & Federation        |   Planned   |
+|  06   | Developer Experience & Integration |   Planned   |
+|  07   | SaaS Platform                      |   Planned   |
+|  08   | Self-Hosted Enterprise             |   Planned   |
+|  09   | Advanced Enterprise IAM            |   Planned   |
+|  10   | Commercial Maturity & Scale        |   Planned   |
 
-### Current Phase --- Phase 01: IAM Core Stabilization
+### Current Phase — Phase 01: IAM Core Stabilization
 
 Phase 01 focuses on validating and strengthening the existing IAM
 foundation before broader protocol and product expansion.
@@ -946,35 +596,44 @@ foundation before broader protocol and product expansion.
 Current workstreams include:
 
 1.  **Session Management & Frontend Alignment**
-    -   Session contract and UUID alignment
-    -   Frontend session-management behavior
-    -   Structured authentication errors
-    -   Shared HTTP client and browser refresh behavior
-    -   Refresh rotation, reuse detection, revocation, and browser-flow
-        verification
+
+    - Session contract and UUID alignment
+    - Frontend session-management behavior
+    - Structured authentication errors
+    - Shared HTTP client and browser refresh behavior
+    - Refresh rotation, reuse detection, revocation, and browser-flow
+      verification
+
 2.  **Audit Semantics & Event Catalog**
-    -   Define the audit event catalog
-    -   Review event coverage
-    -   Establish payload-safety rules
-    -   Define transaction and failure semantics
+
+    - Define the audit event catalog
+    - Review event coverage
+    - Establish payload-safety rules
+    - Define transaction and failure semantics
+
 3.  **Tenant & Organization Boundaries**
-    -   Clarify platform tenant versus organization boundaries
-    -   Define global/platform and tenant-scoped authorization
-    -   Review object-level authorization
-    -   Verify tenant isolation with negative tests
+
+    - Clarify platform tenant versus organization boundaries
+    - Define global/platform and tenant-scoped authorization
+    - Review object-level authorization
+    - Verify tenant isolation with negative tests
+
 4.  **Application Registry Security**
-    -   Review application credentials
-    -   Review credential rotation and storage
-    -   Review scopes and client authentication
+
+    - Review application credentials
+    - Review credential rotation and storage
+    - Review scopes and client authentication
+
 5.  **Regression & Security Verification**
-    -   Strengthen unit, integration, API, and security tests
-    -   Verify cross-domain behavior
-    -   Record evidence and unresolved risks
-    -   Complete a phase-level review
+
+    - Strengthen unit, integration, API, and security tests
+    - Verify cross-domain behavior
+    - Record evidence and unresolved risks
+    - Complete a phase-level review
 
 ### Next Selected Work Item
 
-**Task 1.2A --- Audit Semantics & Event Catalog Design**
+**Task 1.2A — Audit Semantics & Event Catalog Design**
 
 This is the next selected analysis task. It is intended to define the
 audit event model, event coverage, payload safety, and transaction
@@ -988,12 +647,11 @@ findings are reviewed and the relevant scope is approved.
 
 Roadmap status reflects evidence and explicit decisions:
 
--   **Complete:** the phase or task has been formally closed.
--   **In Progress:** active work is underway.
--   **Planned:** approved or identified future work that has not
-    started.
--   **Pending Verification:** implementation is reported, but required
-    behavioral evidence is incomplete.
+- **Complete:** the phase or task has been formally closed.
+- **In Progress:** active work is underway.
+- **Planned:** approved or identified future work that has not started.
+- **Pending Verification:** implementation is reported, but required
+  behavioral evidence is incomplete.
 
 Roadmap entries describe development direction and do not imply that
 planned capabilities are currently available.
@@ -1013,12 +671,12 @@ organizations.
 
 Potential capabilities:
 
--   Managed organizational environments
--   Centralized identity infrastructure
--   Tenant lifecycle management
--   Application integrations
--   Managed platform operations
--   Subscription and customer lifecycle capabilities
+- Managed organizational environments
+- Centralized identity infrastructure
+- Tenant lifecycle management
+- Application integrations
+- Managed platform operations
+- Subscription and customer lifecycle capabilities
 
 ### Self-Hosted Deployment
 
@@ -1028,12 +686,12 @@ environments.
 
 Potential capabilities:
 
--   Private infrastructure deployment
--   Organization-controlled data boundaries
--   Private-cloud compatibility
--   Restricted-network deployment
--   Enterprise-controlled operations
--   Deployment and upgrade management
+- Private infrastructure deployment
+- Organization-controlled data boundaries
+- Private-cloud compatibility
+- Restricted-network deployment
+- Enterprise-controlled operations
+- Deployment and upgrade management
 
 Both deployment models are part of the long-term product direction.
 Neither should be interpreted as a completed commercial offering at the
@@ -1046,38 +704,18 @@ current development stage.
 Project Atlas is guided by engineering principles that influence
 architectural and implementation decisions.
 
-  -----------------------------------------------------------------------
-  Principle                           Direction
-  ----------------------------------- -----------------------------------
-  Security First                      Security boundaries belong in the
-                                      architecture.
-
-  Least Privilege                     Access should be explicitly
-                                      governed.
-
-  Separation of Concerns              Business domains maintain clear
-                                      responsibilities.
-
-  Tenant Isolation                    Organizational and customer
-                                      boundaries must be preserved.
-
-  Maintainability                     Prefer sustainable and
-                                      understandable implementations.
-
-  Verifiability                       Security claims require relevant
-                                      implementation and test evidence.
-
-  Scalability                         Build a foundation that supports
-                                      future growth.
-
-  Simplicity                          Avoid unnecessary complexity.
-
-  Extensibility                       Prepare for future protocols and
-                                      integrations.
-
-  Explicit Decisions                  Architectural changes must be
-                                      reviewed and approved.
-  -----------------------------------------------------------------------
+| Principle              | Direction                                                          |
+|:-----------------------|:-------------------------------------------------------------------|
+| Security First         | Security boundaries belong in the architecture.                    |
+| Least Privilege        | Access should be explicitly governed.                              |
+| Separation of Concerns | Business domains maintain clear responsibilities.                  |
+| Tenant Isolation       | Organizational and customer boundaries must be preserved.          |
+| Maintainability        | Prefer sustainable and understandable implementations.             |
+| Verifiability          | Security claims require relevant implementation and test evidence. |
+| Scalability            | Build a foundation that supports future growth.                    |
+| Simplicity             | Avoid unnecessary complexity.                                      |
+| Extensibility          | Prepare for future protocols and integrations.                     |
+| Explicit Decisions     | Architectural changes must be reviewed and approved.               |
 
 Project execution follows an evidence-based workflow: inspect the
 existing implementation, analyze its behavior and dependencies, propose
@@ -1091,8 +729,9 @@ resulting checkpoint.
 Project Atlas separates its private implementation repository from its
 public-facing project overview.
 
-::: {align="center"}
-``` mermaid
+<div align="center">
+
+```mermaid
 flowchart TB
     A["PROJECT ATLAS"]
 
@@ -1112,7 +751,8 @@ flowchart TB
     style B fill:#7f1d1d,color:#fff,stroke:#ef4444
     style C fill:#164e63,color:#fff,stroke:#06b6d4
 ```
-:::
+
+</div>
 
 The public repository is intended to present the product, its
 architectural direction, technology stack, and selected development
@@ -1123,7 +763,7 @@ are maintained separately in a private repository.
 
 The private project memory currently uses the following core documents:
 
-``` text
+```text
 project-memory/
 ├── PROJECT_MEMORY.md
 ├── MASTER_ROADMAP.md
@@ -1142,11 +782,13 @@ application codebase.
 
 ## 11 · Intellectual Property
 
-::: {align="center"}
-`<img src="https://img.shields.io/badge/INTELLECTUAL_PROPERTY-PROPRIETARY-B91C1C?style=for-the-badge" alt="Proprietary Intellectual Property"/>`{=html}
+<div align="center">
+
+<img src="https://img.shields.io/badge/INTELLECTUAL_PROPERTY-PROPRIETARY-B91C1C?style=for-the-badge" alt="Proprietary Intellectual Property"/>
 
 ### Copyright © 2026 Mehrad. All Rights Reserved.
-:::
+
+</div>
 
 Project Atlas is an independently developed proprietary software
 project.
@@ -1168,7 +810,8 @@ professional visibility, and architectural overview.
 
 ## 12 · Contact & Project Ownership
 
-::: {align="center"}
+<div align="center">
+
 ### PROJECT ATLAS
 
 **Architect & Lead Developer**
@@ -1179,37 +822,39 @@ Mehrad
 
 **Security & Vulnerability Reports**
 
-<projectatlas.security@gmail.com>
-:::
+[<projectatlas.security@gmail.com>](mailto:projectatlas.security@gmail.com)
+
+</div>
 
 ### Areas of Focus
 
--   Identity & Access Management
--   Backend Systems Architecture
--   Authentication & Authorization
--   Multi-Tenant Software Systems
--   Application Security
--   Enterprise Software Engineering
+- Identity & Access Management
+- Backend Systems Architecture
+- Authentication & Authorization
+- Multi-Tenant Software Systems
+- Application Security
+- Enterprise Software Engineering
 
 For technical discussions, architectural inquiries, or potential
 collaboration, please use the contact channels above.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+<div align="center">
+
 # PROJECT ATLAS
 
 ### Identity. Access. Trust.
 
 **Building the foundation for secure digital identity.**
 
-`<br/>`{=html}
+<br/>
 
-`<sub>`{=html}Independently designed and engineered with a focus on
-security, architectural integrity, and long-term
-sustainability.`</sub>`{=html}
+<sub>Independently designed and engineered with a focus on security,
+architectural integrity, and long-term sustainability.</sub>
 
-`<br/>`{=html}`<br/>`{=html}
+<br/><br/>
 
 **© 2026 Mehrad Khodnia · Project Atlas · All Rights Reserved**
-:::
+
+</div>
