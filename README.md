@@ -786,7 +786,7 @@ application codebase.
 
 <img src="https://img.shields.io/badge/INTELLECTUAL_PROPERTY-PROPRIETARY-B91C1C?style=for-the-badge" alt="Proprietary Intellectual Property"/>
 
-### Copyright © 2026 Mehrad. All Rights Reserved.
+### Copyright © 2026 Mehrad Khodnia. All Rights Reserved.
 
 </div>
 
@@ -816,7 +816,7 @@ professional visibility, and architectural overview.
 
 **Architect & Lead Developer**
 
-Mehrad
+Mehrad Khodnia
 
 [![GitHub](https://img.shields.io/badge/GitHub-MehradPR0G-181717?style=for-the-badge&logo=github)](https://github.com/MehradPR0G)
 
